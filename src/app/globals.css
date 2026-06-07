@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050510;
+  background-image:
+    radial-gradient(ellipse 70% 55% at 50% -5%, rgba(0, 229, 255, 0.07) 0%, transparent 65%),
+    radial-gradient(ellipse 45% 45% at 92% 92%, rgba(247, 37, 133, 0.05) 0%, transparent 55%);
+  background-attachment: fixed;
+  color: #e2e8f0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #050510; }
+::-webkit-scrollbar-thumb { background: rgba(0,229,255,0.25); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,229,255,0.5); }
+
+::selection { background: rgba(0,229,255,0.2); color: #00e5ff; }
+
+/* ─── Neon glow utilities ─── */
+
+.glow-cyan {
+  color: #00e5ff;
+  text-shadow:
+    0 0 6px rgba(0,229,255,1),
+    0 0 14px rgba(0,229,255,0.7),
+    0 0 30px rgba(0,229,255,0.4),
+    0 0 60px rgba(0,229,255,0.15);
+}
+
+.glow-green {
+  color: #00ff9f;
+  text-shadow:
+    0 0 6px rgba(0,255,159,1),
+    0 0 14px rgba(0,255,159,0.7),
+    0 0 30px rgba(0,255,159,0.4),
+    0 0 60px rgba(0,255,159,0.15);
+}
+
+.glow-magenta {
+  color: #f72585;
+  text-shadow:
+    0 0 6px rgba(247,37,133,1),
+    0 0 14px rgba(247,37,133,0.6),
+    0 0 30px rgba(247,37,133,0.3);
+}
+
+/* Soft ambient glow — for names/titles, not harsh */
+.glow-soft-cyan {
+  color: #00e5ff;
+  text-shadow:
+    0 0 20px rgba(0,229,255,0.5),
+    0 0 50px rgba(0,229,255,0.2),
+    0 0 100px rgba(0,229,255,0.08);
+}
+
+/* Card with neon cyan border glow */
+.card-neon {
+  background: rgba(0,229,255,0.02);
+  border: 1px solid rgba(0,229,255,0.12);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+.card-neon:hover {
+  background: rgba(0,229,255,0.04);
+  border-color: rgba(0,229,255,0.45);
+  box-shadow: 0 0 25px rgba(0,229,255,0.1), inset 0 0 20px rgba(0,229,255,0.03);
+}
+
+/* Card with green glow */
+.card-neon-green {
+  background: rgba(0,255,159,0.02);
+  border: 1px solid rgba(0,255,159,0.12);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.card-neon-green:hover {
+  border-color: rgba(0,255,159,0.4);
+  box-shadow: 0 0 25px rgba(0,255,159,0.08);
+}
+
+/* Neon button */
+.btn-neon {
+  background: transparent;
+  border: 1px solid rgba(0,229,255,0.6);
+  color: #00e5ff;
+  text-shadow: 0 0 8px rgba(0,229,255,0.8);
+  box-shadow: 0 0 12px rgba(0,229,255,0.15), inset 0 0 12px rgba(0,229,255,0.05);
+  transition: all 0.25s ease;
+}
+.btn-neon:hover {
+  background: rgba(0,229,255,0.1);
+  border-color: rgba(0,229,255,1);
+  box-shadow: 0 0 20px rgba(0,229,255,0.3), inset 0 0 20px rgba(0,229,255,0.08);
+}
+
+.btn-neon-solid {
+  background: rgba(0,229,255,0.12);
+  border: 1px solid rgba(0,229,255,0.5);
+  color: #00e5ff;
+  text-shadow: 0 0 8px rgba(0,229,255,0.8);
+  box-shadow: 0 0 15px rgba(0,229,255,0.2);
+  transition: all 0.25s ease;
+}
+.btn-neon-solid:hover {
+  background: rgba(0,229,255,0.2);
+  box-shadow: 0 0 25px rgba(0,229,255,0.35);
+}
+
+/* Neon horizontal rule */
+.neon-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(0,229,255,0.4) 50%, transparent 100%);
+}
