@@ -6,11 +6,17 @@ export const translations = {
       links: [
         { href: '#about', label: 'About' },
         { href: '#experience', label: 'Experience' },
+        { href: '#approach', label: 'Approach' },
+        { href: '#ventures', label: 'Ventures' },
         { href: '#capabilities', label: 'Capabilities' },
         { href: '#education', label: 'Education' },
         { href: '#recognition', label: 'Recognition' },
+        { href: '#testimonials', label: 'Testimonials' },
+        { href: '#now', label: 'Now' },
       ],
       cta: 'CONTACT →',
+      menuOpen: 'Open menu',
+      menuClose: 'Close menu',
     },
     hero: {
       label: 'Mexico City, MX · AI & Data Leadership',
@@ -22,13 +28,14 @@ export const translations = {
       ],
       taglineMetric: '$50M+ MXN',
       taglineText: 'P&L impact from AI systems that replaced guesswork in demand, inventory, and commercial decisions.',
-      cta1: 'GET IN TOUCH',
       cta2: 'VIEW EXPERIENCE',
+      cta3: 'BOOK A CALL',
       stats: [
         { value: '$50M+', unit: 'MXN', label: 'P&L impact' },
         { value: '9', unit: 'ppl', label: 'team led' },
         { value: '60%', unit: '', label: 'infra cost cut' },
       ],
+      efficiencyLine: 'Same operating principle at every scale: my own AI agents (ARIA) run in production for under $100/month.',
     },
     about: {
       label: '01 / About',
@@ -125,8 +132,63 @@ export const translations = {
         },
       ],
     },
+    approach: {
+      label: '03 / Approach',
+      heading: 'First principles, not best practices.',
+      subheading: 'How a real $23M MXN/year decision actually got made.',
+      intro: "Most case studies skip straight to the result. Here's the reasoning behind one — the spare-parts supply model for Mexico's largest private gas station network.",
+      steps: [
+        {
+          title: 'The obvious answers were both wrong',
+          description: "Centralize all spare parts? Per-unit cost drops, but warehousing and logistics explode across 100+ stations nationwide. Let every station hold its own? Fast, but ties up working capital everywhere and produces inconsistent service. Neither extreme survives contact with the real network.",
+        },
+        {
+          title: 'Classify by criticality before deciding where anything lives',
+          description: "Before asking 'where should parts be stored,' the real question is 'what kind of part is this.' Built a rotation/risk model plus interviews with operations experts to split the catalog into three tiers: high/medium criticality (centralize), low criticality with active vendor relationships (restitution via institutional schedules), and parts already covered by maintenance policies.",
+        },
+        {
+          title: 'Solve what remains as a location problem',
+          description: 'For the centralized tier, the question becomes geospatial: which stations have physical space for a parts warehouse, and what is the minimum number of warehouses that covers 100% of demand without leaving any station stranded? Built a geospatial optimization model to answer exactly that.',
+        },
+        {
+          title: 'Result',
+          description: '$23M MXN per year in savings — not from one big idea, but from refusing to treat "spare parts" as a single problem with a single answer.',
+        },
+      ],
+    },
+    ventures: {
+      label: '04 / Ventures',
+      heading: 'What I build when no one assigns it.',
+      subheading: 'Independent ventures, designed and built end-to-end — proof that the strategy is backed by hands-on execution.',
+      projects: [
+        {
+          name: 'ARIA',
+          tagline: 'The AI Operating System for Modern Organizations',
+          description: 'A modular multi-agent platform — specialized agents (COO, CFO, CMO, CTO) operating continuously via Telegram and WhatsApp, no app required. Started as a personal intelligence system, designed to scale into a B2B SaaS for LATAM.',
+          stack: ['Python / FastAPI', 'Claude (Haiku / Sonnet)', 'Supabase', 'Telegram & WhatsApp', 'Agentic orchestration'],
+          status: 'Founder · In production · LATAM SaaS roadmap',
+          highlights: [
+            'Multi-agent architecture: dedicated agents for daily intelligence, financial monitoring, and reputation/content management',
+            'Production agent runs automated financial monitoring across multiple institutions on a sub-$100/month infrastructure budget',
+            'Three-phase venture model: personal tool → consulting practice → multi-tenant SaaS platform',
+          ],
+        },
+        {
+          name: 'Zyra',
+          tagline: 'AI-powered commercial strategy builder for catalog retail',
+          description: 'A full-stack agentic copilot that turns natural-language requests into optimized commercial strategies — combining an LLM agent, a linear-programming optimization engine, and a semantic layer over retail data. Designed, architected, and built solo, end-to-end.',
+          stack: ['Next.js 14 / Tailwind', 'FastAPI', 'Claude (Haiku / Sonnet)', 'Databricks / Delta Lake', 'Linear optimization (PuLP)'],
+          status: 'Founder · In production with first client',
+          highlights: [
+            'Agentic pipeline: natural-language intent → constraint extraction → optimization across 6 scoring dimensions and 17 commercial archetypes',
+            'Compresses a multi-hour manual strategy-building process into minutes',
+            'Built on a governed Lakehouse architecture (Unity Catalog, Delta Lake) — designed to be reusable across catalog retailers, not bespoke',
+          ],
+        },
+      ],
+    },
     capabilities: {
-      label: '03 / Capabilities',
+      label: '05 / Capabilities',
       heading: 'The full stack of impact.',
       categories: [
         {
@@ -161,7 +223,7 @@ export const translations = {
       ],
     },
     education: {
-      label: '04 / Education',
+      label: '06 / Education',
       heading: 'Built on academic excellence.',
       schools: [
         {
@@ -193,7 +255,7 @@ export const translations = {
       ],
     },
     recognition: {
-      label: '05 / Recognition',
+      label: '07 / Recognition',
       heading: 'A history of distinction.',
       awards: [
         {
@@ -235,7 +297,48 @@ export const translations = {
       ],
       cta: 'Open to executive AI & strategy roles · Mexico & globally',
     },
+    testimonials: {
+      label: '08 / Testimonials',
+      heading: 'What people say after working with him.',
+      subheading: 'Unsolicited words from people who managed, taught, or worked alongside him.',
+    },
+    now: {
+      label: '09 / Now',
+      heading: "What I'm building right now.",
+      subheading: 'A live log, not a static résumé — because momentum is the thing a snapshot can’t show.',
+      entries: [
+        {
+          date: '2026-06',
+          tag: 'Portfolio',
+          text: 'Shipped EDGAR.AI — a Claude-powered conversational assistant embedded in this site, with streaming responses and a single source of truth for every metric.',
+        },
+        {
+          date: '2026-06',
+          tag: 'ARIA',
+          text: 'Agent CMO (V4) in active construction — a weekly content-generation flow, alongside the COO and CFO agents already running in production.',
+        },
+        {
+          date: '2026-04',
+          tag: 'Zyra',
+          text: 'First catalog-retail client live in production — natural-language requests now compress a multi-hour strategy-building process into minutes.',
+        },
+      ],
+    },
     footer: 'Edgar Lozano Nieto',
+    chat: {
+      label: 'EDGAR.AI',
+      title: 'Ask EDGAR.AI',
+      subtitle: "Ask me anything about Edgar's experience, impact, or fit for your team.",
+      placeholder: 'Type a message…',
+      welcome: "Hi! I'm EDGAR.AI. Ask me about Edgar's experience, impact, or why he'd be a great fit for your team.",
+      suggestions: [
+        'Give me 3 reasons to hire Edgar',
+        "What's his biggest measurable impact?",
+        'Is he a fit for an AI leadership role?',
+      ],
+      error: 'Something went wrong. Please try again.',
+      send: 'Send',
+    },
   },
 
   // ─────────────────────────────────────────────────
@@ -246,11 +349,17 @@ export const translations = {
       links: [
         { href: '#about', label: 'Sobre Mí' },
         { href: '#experience', label: 'Experiencia' },
+        { href: '#approach', label: 'Forma de Pensar' },
+        { href: '#ventures', label: 'Proyectos' },
         { href: '#capabilities', label: 'Capacidades' },
         { href: '#education', label: 'Educación' },
         { href: '#recognition', label: 'Reconocimientos' },
+        { href: '#testimonials', label: 'Testimonios' },
+        { href: '#now', label: 'Ahora' },
       ],
       cta: 'CONTACTO →',
+      menuOpen: 'Abrir menú',
+      menuClose: 'Cerrar menú',
     },
     hero: {
       label: 'Ciudad de México · Liderazgo en IA y Datos',
@@ -262,13 +371,14 @@ export const translations = {
       ],
       taglineMetric: '$50M+ MXN',
       taglineText: 'de impacto en P&L mediante sistemas de IA que eliminaron la incertidumbre en decisiones de demanda, inventario y estrategia comercial.',
-      cta1: 'CONTÁCTAME',
       cta2: 'VER EXPERIENCIA',
+      cta3: 'AGENDAR LLAMADA',
       stats: [
         { value: '$50M+', unit: 'MXN', label: 'impacto P&L' },
         { value: '9', unit: 'pers.', label: 'equipo liderado' },
         { value: '60%', unit: '', label: 'reducción infraestructura' },
       ],
+      efficiencyLine: 'El mismo principio operativo en cualquier escala: mis propios agentes de IA (ARIA) corren en producción por menos de $100 USD/mes.',
     },
     about: {
       label: '01 / Sobre Mí',
@@ -365,8 +475,63 @@ export const translations = {
         },
       ],
     },
+    approach: {
+      label: '03 / Forma de Pensar',
+      heading: 'Primeros principios, no mejores prácticas.',
+      subheading: 'Cómo se tomó realmente una decisión de $23M MXN/año.',
+      intro: 'La mayoría de los casos de éxito van directo al resultado. Aquí está el razonamiento detrás de uno — el modelo de abastecimiento de refacciones para la red gasolinera privada más grande de México.',
+      steps: [
+        {
+          title: 'Las dos respuestas obvias estaban mal',
+          description: '¿Centralizar todas las refacciones? El costo unitario baja, pero la logística y el almacenamiento se disparan en más de 100 estaciones a nivel nacional. ¿Que cada estación tenga su propio inventario? Es rápido, pero inmoviliza capital de trabajo en todas partes y genera un servicio inconsistente. Ningún extremo sobrevive al contacto con la red real.',
+        },
+        {
+          title: 'Clasificar por criticidad antes de decidir dónde vive cada cosa',
+          description: 'Antes de preguntar "dónde se guarda cada refacción", la pregunta real es "qué tipo de refacción es esta". Se construyó un modelo de rotación/riesgo más entrevistas con expertos operativos para dividir el catálogo en tres niveles: criticidad alta/media (centralizar), criticidad baja con proveedores activos (restitución vía tabuladores institucionalizados), y refacciones ya cubiertas por pólizas de mantenimiento.',
+        },
+        {
+          title: 'Resolver lo que queda como un problema de ubicación',
+          description: 'Para el nivel centralizado, la pregunta se vuelve geoespacial: ¿qué estaciones tienen espacio físico para una bodega de refacciones, y cuál es el número mínimo de bodegas que cubre el 100% de la demanda sin dejar ninguna estación desatendida? Se construyó un modelo de optimización geoespacial para responder exactamente eso.',
+        },
+        {
+          title: 'Resultado',
+          description: '$23M MXN al año en ahorros — no por una sola gran idea, sino por negarse a tratar "refacciones" como un solo problema con una sola respuesta.',
+        },
+      ],
+    },
+    ventures: {
+      label: '04 / Proyectos Propios',
+      heading: 'Lo que construyo cuando nadie me lo pide.',
+      subheading: 'Proyectos propios, diseñados y construidos de punta a punta — prueba de que la estrategia está respaldada por ejecución real.',
+      projects: [
+        {
+          name: 'ARIA',
+          tagline: 'El Sistema Operativo de IA para Organizaciones Modernas',
+          description: 'Plataforma modular de agentes de IA — agentes especializados (COO, CFO, CMO, CTO) que operan de forma continua vía Telegram y WhatsApp, sin necesidad de una app. Comenzó como un sistema de inteligencia personal, diseñado para escalar a un SaaS B2B para LATAM.',
+          stack: ['Python / FastAPI', 'Claude (Haiku / Sonnet)', 'Supabase', 'Telegram & WhatsApp', 'Orquestación agéntica'],
+          status: 'Fundador · En producción · Roadmap SaaS LATAM',
+          highlights: [
+            'Arquitectura multiagente: agentes dedicados para inteligencia diaria, monitoreo financiero y gestión de reputación/contenido',
+            'Agente en producción ejecuta monitoreo financiero automatizado en múltiples instituciones con un presupuesto de infraestructura menor a $100 USD/mes',
+            'Modelo de negocio en tres fases: herramienta personal → práctica de consultoría → plataforma SaaS multi-tenant',
+          ],
+        },
+        {
+          name: 'Zyra',
+          tagline: 'Copiloto de IA para estrategia comercial en retail de catálogo',
+          description: 'Copiloto agéntico full-stack que convierte solicitudes en lenguaje natural en estrategias comerciales optimizadas — combinando un agente LLM, un motor de optimización por programación lineal y una capa semántica sobre datos de retail. Diseñado, arquitectado y construido en solitario, de punta a punta.',
+          stack: ['Next.js 14 / Tailwind', 'FastAPI', 'Claude (Haiku / Sonnet)', 'Databricks / Delta Lake', 'Optimización lineal (PuLP)'],
+          status: 'Fundador · En producción con primer cliente',
+          highlights: [
+            'Pipeline agéntico: intención en lenguaje natural → extracción de restricciones → optimización en 6 dimensiones de scoring y 17 arquetipos comerciales',
+            'Comprime un proceso manual de varias horas para construir estrategias a solo minutos',
+            'Construido sobre una arquitectura Lakehouse gobernada (Unity Catalog, Delta Lake) — diseñada para ser reutilizable entre cadenas de retail de catálogo, no a la medida',
+          ],
+        },
+      ],
+    },
     capabilities: {
-      label: '03 / Capacidades',
+      label: '05 / Capacidades',
       heading: 'El stack completo de impacto.',
       categories: [
         {
@@ -401,7 +566,7 @@ export const translations = {
       ],
     },
     education: {
-      label: '04 / Educación',
+      label: '06 / Educación',
       heading: 'Excelencia académica como base.',
       schools: [
         {
@@ -433,7 +598,7 @@ export const translations = {
       ],
     },
     recognition: {
-      label: '05 / Reconocimientos',
+      label: '07 / Reconocimientos',
       heading: 'Un historial de distinción.',
       awards: [
         {
@@ -475,6 +640,47 @@ export const translations = {
       ],
       cta: 'Disponible para roles ejecutivos en IA y estrategia · México y global',
     },
+    testimonials: {
+      label: '08 / Testimonios',
+      heading: 'Lo que dicen después de trabajar con él.',
+      subheading: 'Palabras no solicitadas de personas que lo dirigieron, le dieron clase, o trabajaron a su lado.',
+    },
+    now: {
+      label: '09 / Ahora',
+      heading: 'Lo que estoy construyendo en este momento.',
+      subheading: 'Un registro vivo, no un CV estático — porque el momentum es justo lo que una foto fija no puede mostrar.',
+      entries: [
+        {
+          date: '2026-06',
+          tag: 'Portfolio',
+          text: 'Lancé EDGAR.AI — un asistente conversacional con Claude integrado en este sitio, con respuestas en streaming y una sola fuente de verdad para cada métrica.',
+        },
+        {
+          date: '2026-06',
+          tag: 'ARIA',
+          text: 'Agente CMO (V4) en construcción activa — un flujo semanal de generación de contenido, junto a los agentes COO y CFO que ya operan en producción.',
+        },
+        {
+          date: '2026-04',
+          tag: 'Zyra',
+          text: 'Primer cliente de retail de catálogo en producción — las solicitudes en lenguaje natural comprimen un proceso de horas a minutos.',
+        },
+      ],
+    },
     footer: 'Edgar Lozano Nieto',
+    chat: {
+      label: 'EDGAR.AI',
+      title: 'Pregúntale a EDGAR.AI',
+      subtitle: 'Pregúntame lo que quieras sobre la experiencia, el impacto o el fit de Edgar para tu equipo.',
+      placeholder: 'Escribe un mensaje…',
+      welcome: '¡Hola! Soy EDGAR.AI. Pregúntame sobre la experiencia de Edgar, su impacto, o por qué sería una gran adición a tu equipo.',
+      suggestions: [
+        'Dame 3 razones para contratar a Edgar',
+        '¿Cuál es su mayor impacto medible?',
+        '¿Es un buen fit para un rol de liderazgo en IA?',
+      ],
+      error: 'Algo salió mal. Intenta de nuevo.',
+      send: 'Enviar',
+    },
   },
 } as const

@@ -1,6 +1,7 @@
 'use client'
 import { useLanguage } from '@/context/LanguageContext'
 import { translations } from '@/lib/translations'
+import { cvData } from '@/lib/cvData'
 
 export default function Footer() {
   const { lang } = useLanguage()
@@ -12,6 +13,14 @@ export default function Footer() {
         <p className="font-mono text-xs text-slate-600 tracking-wider">
           edgar.lozano8383@gmail.com · +52 442 109 0746 · Mexico City, MX
         </p>
+        <a
+          href={cvData.identity.bookingUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-mono text-xs glow-green tracking-wider hover:underline"
+        >
+          {t.hero.cta3}
+        </a>
         <p className="font-mono text-xs text-slate-700">
           © 2025 {t.footer}
         </p>

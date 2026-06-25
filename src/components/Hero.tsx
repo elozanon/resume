@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { useEffect, useState } from 'react'
 import { useLanguage } from '@/context/LanguageContext'
 import { translations } from '@/lib/translations'
+import { cvData } from '@/lib/cvData'
 
 function useTypewriter(words: readonly string[]) {
   const [index, setIndex] = useState(0)
@@ -119,8 +120,13 @@ export default function Hero() {
           </motion.p>
 
           <motion.div variants={itemVariants} className="flex flex-wrap gap-3 pt-1">
-            <a href="mailto:edgar.lozano8383@gmail.com" className="btn-neon-solid px-5 py-2.5 rounded-lg text-sm font-mono tracking-wider">
-              {t.cta1}
+            <a
+              href={cvData.identity.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-neon-solid-green px-5 py-2.5 rounded-lg text-sm font-mono tracking-wider"
+            >
+              {t.cta3}
             </a>
             <a href="#experience" className="btn-neon px-5 py-2.5 rounded-lg text-sm font-mono tracking-wider">
               {t.cta2}
@@ -146,6 +152,14 @@ export default function Hero() {
               </div>
             ))}
           </motion.div>
+
+          <motion.p
+            variants={itemVariants}
+            className="text-slate-500 text-xs md:text-sm font-mono max-w-lg pl-4"
+            style={{ borderLeft: '2px solid rgba(0,255,159,0.4)' }}
+          >
+            {t.efficiencyLine}
+          </motion.p>
         </motion.div>
       </div>
 
